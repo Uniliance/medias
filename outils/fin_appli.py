@@ -38,7 +38,7 @@ sh = Image.new('L', (W, H), 0); ImageDraw.Draw(sh).rounded_rectangle((310, 400, 
 img = Image.composite(Image.new('RGB', (W, H), (2, 10, 14)), img, sh.filter(ImageFilter.GaussianBlur(26)))
 img.paste(logo, ((W - S)//2, 380), logo); d = ImageDraw.Draw(img)
 
-centre("L'APPLI DU CHÂTEAU INTÉRIEUR", font('Cinzel600.ttf', 40), 930, OR, 6)
+centre("APPLI CHÂTEAU INTÉRIEUR", font('Cinzel600.ttf', 40), 930, OR, 6)
 centre("Ton monde intérieur", font('PlayfairI400.ttf', 84), 1020, CREME)
 centre("a enfin une carte", font('PlayfairI400.ttf', 84), 1122, OR_CLAIR)
 # filet doré avec un losange framboise au centre
