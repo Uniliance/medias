@@ -45,6 +45,12 @@ Pour une vidéo verticale où quelqu'un parle (1 à 10 minutes), `outils/monteur
 
 Besoins : `ffmpeg`, `pip install faster-whisper scipy pillow --break-system-packages`, domaines `huggingface.co` et `*.hf.co` autorisés.
 
+### Variante « appli » (vidéo qui parle de l'appli du Château)
+
+Même montage que la section 4, avec deux changements :
+- **Titre « CHÂTEAU INTÉRIEUR »** au-dessus de la tête, affiché toute la vidéo : `python3 outils/titre_chateau.py` écrit `titre.png` (voile turquoise léger en haut, lettres dorées Cinzel). Il se superpose à la vidéo avec un fondu (filtre `overlay` + `fade=alpha=1`).
+- **Écran de fin « appli »** de 3 s, `modeles/fin-appli.png` (régénérable par `python3 outils/fin_appli.py`) : logo, « Ton monde intérieur a enfin une carte », bouton « uniliance.life/appli », fond turquoise et or, touche framboise. À utiliser à la place de `plan-de-fin-chateau.png`.
+
 ## 3. Ligne éditoriale
 
 - **Chaque publication offre une clé du Château** : une chambre, une carte, un éclairage. La promotion (accompagnement, appli, replay d'atelier) vient en second.
@@ -123,3 +129,4 @@ Publications prêtes et validées, pour un jour sans autre contenu. Elles sont d
 - 19 nov. 2026 : exception « 3 par jour » pour les extraits des lives Prout Cosmique ; les 24 extraits du live 04 sont dans `videos/2026/11/prout04-*` et programmés du 19 au 27 nov. Martin, avec Claude.
 - 19 nov. 2026 : ajout du Monteur Uniliance (`outils/monteur.py`, polices Anton / Fraunces Black Italic / Permanent Marker, `modeles/fin-uniliance/`). Martin, avec Claude.
 - 20 nov. 2026 : calendrier des publications du Cosmolab synchronisé avec Metricool chaque matin, et après chaque programmation par Claude. Martin, avec Claude.
+\n- 1 déc. 2026 : variante « appli » (titre Château Intérieur sur la vidéo, écran de fin appli). Étienne, avec Claude.\n
